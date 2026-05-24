@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "global3pro",
+  "compatibility_date": "2026-05-24",
+  "pages_build_output_dir": "public",
+  "kv_namespaces": [
+    { "binding": "GLOBAL3_KV", "id": "A_REMPLACER_PAR_ID_KV" }
+  ],
+  "d1_databases": [
+    { "binding": "DB", "database_name": "global3_db", "database_id": "A_REMPLACER_PAR_ID_D1" }
+  ]
+}

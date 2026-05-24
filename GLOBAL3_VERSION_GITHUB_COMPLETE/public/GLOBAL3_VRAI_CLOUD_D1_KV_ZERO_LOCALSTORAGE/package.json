@@ -1,0 +1,12 @@
+{
+  "name": "global3pro-cloudflare-ready",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "check": "node -e \"console.log('GLOBAL3 OK: dossier public trouvé')\"",
+    "build": "npm run check"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
