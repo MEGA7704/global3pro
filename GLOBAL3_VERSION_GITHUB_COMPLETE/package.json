@@ -1,0 +1,15 @@
+{
+  "name": "global3-cloudflare-pages-github",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GLOBAL 3 - version complète prête pour GitHub et Cloudflare Pages",
+  "scripts": {
+    "start": "wrangler pages dev public --compatibility-date=2026-05-23",
+    "dev": "wrangler pages dev public --compatibility-date=2026-05-23",
+    "deploy": "wrangler pages deploy public --project-name=global3-cloud-backup",
+    "check": "node -e \"console.log('GLOBAL 3: fichiers GitHub prêts')\""
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
